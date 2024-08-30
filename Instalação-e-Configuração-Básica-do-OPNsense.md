@@ -11,9 +11,11 @@ Importante: Se desejar migrar configurações de um outro sistema OPNsense, pres
 Acesso ao Instalador:
 
 Após o carregamento completo do sistema, faça login como:
+
 Usuário: installer
 Senha: OPNsense
-Configuração do Sistema
+
+_## Configuração do Sistema _
 
 _## Layout do Teclado:_
 
