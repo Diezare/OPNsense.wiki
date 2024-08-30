@@ -1,0 +1,12 @@
+Fazer login na tela e ir na opção 8
+
+	pkg update
+	OPNsense-update -bkp ou OPNsense-update -u
+ 
+verificar a versão
+
+	OPNsense-version
+
+após a atualização, reiniciar
+
+	reboot
